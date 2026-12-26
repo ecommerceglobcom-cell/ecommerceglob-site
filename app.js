@@ -137,6 +137,7 @@ if(form)form.addEventListener('change',()=>{
 
 const mb=document.getElementById('menu'),mn=document.getElementById('mnav');
 if(mb&&mn)mb.addEventListener('click',()=>{const o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o);document.body.classList.toggle('menu-open',o)});
+if(mb&&mn){const cl=()=>{mn.classList.remove('open');mb.setAttribute('aria-expanded',false);document.body.classList.remove('menu-open')};document.addEventListener('click',e=>{if(mn.classList.contains('open')&&!mn.contains(e.target)&&!mb.contains(e.target))cl()});document.addEventListener('keydown',e=>{if(e.key==='Escape')cl()})}
 }
 /* v3 – header shadow, scroll reveal, count-up */
 {
