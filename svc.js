@@ -35,6 +35,8 @@ list.forEach(function(x){
   x.el.id='s-'+x.id;
   var b=document.createElement('button');b.type='button';b.className='svclink';b.innerHTML=LBL;
   b.addEventListener('click',function(){share(x.id,x.h3,b)});
+  var pg=(window.EG_SVCMAP||{})[x.id];
+  if(pg){var a=document.createElement('a');a.className='svcmore';a.href=pg+'.html';a.innerHTML='<span class="en">Learn more →</span><span class="az">Ətraflı →</span><span class="tr">Detaylı bilgi →</span><span class="ru">Подробнее →</span>';x.el.appendChild(a)}
   x.el.appendChild(b);
 });
 
