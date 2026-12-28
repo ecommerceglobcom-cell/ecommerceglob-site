@@ -1073,3 +1073,5 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .sv-calc .pside{position:static!important;width:auto!important}
 .sv-note{margin:4px 0 0 54px;padding:10px 14px;border-radius:12px;background:#f0fafb;border:1px solid #cfe9ec;font-size:14px;color:#0b3b45}
 @media(max-width:600px){.sv-note{margin-left:0}}
+.sv-docbox{background:#f0fafb;border:1px solid #cfe9ec;border-radius:18px;padding:22px}
+.sv-docbox h2{font-size:20px!important;margin-bottom:8px!important}.sv-docbox p{margin:0 0 14px;color:#374151;line-height:1.55}
