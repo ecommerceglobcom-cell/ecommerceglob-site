@@ -247,7 +247,7 @@ if(box){
 var lang=function(){return document.documentElement.dataset.l||'az'};
 /* quiz */
 var qb=document.querySelector('.qbox');
-if(qb){var FLOW=JSON.parse(qb.dataset.flow),st={},path=[],pos=0;var dots=qb.querySelectorAll('.qdots i'),back=qb.querySelector('.qback');
+if(qb&&qb.dataset.flow){var FLOW=JSON.parse(qb.dataset.flow),st={},path=[],pos=0;var dots=qb.querySelectorAll('.qdots i'),back=qb.querySelector('.qback');
 function stepEl(k){return qb.querySelector('.qstep[data-step="'+k+'"]')}
 function show(k,n){qb.querySelectorAll('.qstep').forEach(function(s){s.hidden=s.dataset.step!==k});var tot=1+(path.length||2);dots.forEach(function(d,i){d.style.display=i<tot?'':'none';d.classList.toggle('on',i<n)});}
 function result(k){qb.querySelectorAll('.qstep').forEach(function(s){s.hidden=true});dots.forEach(function(d){d.classList.add('on')});qb.querySelectorAll('.qres').forEach(function(r){var on=r.dataset.r===k;r.hidden=!on;if(on){var h=r.querySelector('h3 .'+lang());var msg={az:'Salam! Saytdakı testə görə bu xidmətlə maraqlanıram: ',en:'Hello! Based on the website test I am interested in: ',tr:'Merhaba! Sitedeki teste göre şu hizmetle ilgileniyorum: ',ru:'Здравствуйте! По тесту на сайте меня интересует: '}[lang()]+(h?h.textContent:'');r.querySelector('.qwa').href='https://wa.me/994516996563?text='+encodeURIComponent(msg);}});back.hidden=false;}
@@ -259,7 +259,7 @@ qb.addEventListener('click',function(e){var b=e.target.closest('.qopt');
  if(e.target.closest('.qback')){st={};path=[];pos=0;qb.querySelectorAll('.qres').forEach(function(r){r.hidden=true});back.hidden=true;show('goal',1)}});}
 /* mobile bottom bar */
 var bar=document.createElement('div');bar.className='mbar';
-bar.innerHTML='<a href="app.html" class="mb-tl"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4M9 7h6M9 11h6"/></svg><span class="en">Tools</span><span class="az">Alətlər</span><span class="tr">Araçlar</span><span class="ru">Инструменты</span></a><a href="pricing.html" class="mb-pr"><span class="en">Prices</span><span class="az">Qiymətlər</span><span class="tr">Fiyatlar</span><span class="ru">Цены</span></a><a href="https://wa.me/994516996563" target="_blank" rel="noopener" class="mb-wa"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span class="en">Write on WhatsApp</span><span class="az">WhatsApp-da yazın</span><span class="tr">WhatsApp\'tan yazın</span><span class="ru">Написать в WhatsApp</span></a>';
+bar.innerHTML='<a href="app.html" class="mb-tl"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4M9 7h6M9 11h6"/></svg><span class="en">Tools</span><span class="az">Alətlər</span><span class="tr">Araçlar</span><span class="ru">Инструменты</span></a><a href="services.html" class="mb-pr"><span class="en">Prices</span><span class="az">Qiymətlər</span><span class="tr">Fiyatlar</span><span class="ru">Цены</span></a><a href="https://wa.me/994516996563" target="_blank" rel="noopener" class="mb-wa"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span class="en">Write on WhatsApp</span><span class="az">WhatsApp-da yazın</span><span class="tr">WhatsApp\'tan yazın</span><span class="ru">Написать в WhatsApp</span></a>';
 document.body.appendChild(bar);document.body.classList.add('has-mbar');
 /* pricing view toggle */
 var vt=document.querySelector('.vtog');
@@ -301,7 +301,7 @@ if(!window.__ny)return;
 document.documentElement.classList.add('ny');
 var L=function(en,az,tr,ru){return '<span class="en">'+en+'</span><span class="az">'+az+'</span><span class="tr">'+tr+'</span><span class="ru">'+ru+'</span>'};
 /* banner */
-var b=document.createElement('a');b.className='ny-bar';b.href='pricing.html';
+var b=document.createElement('a');b.className='ny-bar';b.href='services.html';
 b.innerHTML='<span class="ny-ic">🎄</span>'+L('New Year sale: <b>10% off</b> most services – until 8 January','Yeni il endirimi: əksər xidmətlərə <b>10%</b> – 8 yanvara qədər','Yılbaşı indirimi: çoğu hizmette <b>%10</b> – 8 Ocak\'a kadar','Новогодняя скидка: <b>10%</b> на большинство услуг – до 8 января')+'<span class="ny-go">'+L('See prices →','Qiymətlərə baxın →','Fiyatları görün →','Смотреть цены →')+'</span>';
 document.body.insertBefore(b,document.body.firstChild);
 /* strike prices */

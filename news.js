@@ -45,7 +45,7 @@ window.EG_NEWS = [
   ru: 'Если продаёте в Европе, в 2027 году Великобритания может стать выгоднее. Проверьте цены на мелкие товары в ЕС.'
  },
  src: 'Amazon Seller Forums / ShopAppy', url: 'https://shopappy.com/ecommerce/amazon/amazon-uk-fba-fees-2027-cuts',
- cta: { href: 'pricing.html#ecom', t: { az: 'Amazon hesabı və təlim', en: 'Amazon account and training', tr: 'Amazon hesabı ve eğitim', ru: 'Аккаунт Amazon и обучение' } }
+ cta: { href: 'services.html#ecom', t: { az: 'Amazon hesabı və təlim', en: 'Amazon account and training', tr: 'Amazon hesabı ve eğitim', ru: 'Аккаунт Amazon и обучение' } }
 },
 {
  id: '2026-12-bfcm-record', date: '2026-12-26', tag: 'TikTok Shop',
@@ -91,7 +91,7 @@ window.EG_NEWS = [
   ru: 'Если продаёте на Etsy, прочитайте новые условия. Подумайте о продаже своих дизайнов и в других каналах (свой сайт, Shopify), чтобы не зависеть от одной площадки.'
  },
  src: 'FitSmallBusiness / Newsweek', url: 'https://fitsmallbusiness.com/smb-news/etsy-ai-rules-for-sellers/',
- cta: { href: 'pricing.html#ecom', t: { az: 'Öz Shopify mağazanızı açın', en: 'Open your own Shopify store', tr: 'Kendi Shopify mağazanızı açın', ru: 'Откройте свой магазин Shopify' } }
+ cta: { href: 'services.html#ecom', t: { az: 'Öz Shopify mağazanızı açın', en: 'Open your own Shopify store', tr: 'Kendi Shopify mağazanızı açın', ru: 'Откройте свой магазин Shopify' } }
 }
 ];
 
