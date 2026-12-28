@@ -329,3 +329,25 @@ var last=0;(function loop(t){requestAnimationFrame(loop);if(t-last<33||document.
  for(var k=0;k<F.length;k++){var f=F[k];f.y+=f.s;f.d+=.01;f.x+=Math.sin(f.d)*.4;if(f.y>H+5){f.y=-5;f.x=Math.random()*W}x.beginPath();x.arc(f.x,f.y,f.r,0,6.28);x.fill()}})(0);
 })();
 /* /ny */
+/* azn: approximate manat next to USD prices (AZ only) */
+(function(){
+var RATE=1.70;window.EG_RATE=RATE;
+function fmt(n){return '≈ '+Math.round(n*RATE).toLocaleString('en-US').replace(/,/g,' ')+' ₼'}
+function usdOf(el){
+  var src=el.querySelector(':scope > .az')||el;
+  if(src.querySelectorAll('b.now').length>1)return null;
+  var t='';var w=document.createTreeWalker(src,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return n.parentNode.closest('s,del,.azn')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});var n;while(n=w.nextNode())t+=n.nodeValue;
+  var m=t.match(/\$(\d[\d,]*(?:\.\d+)?)/g);if(!m||m.length>1)return null;return parseFloat(m[m.length-1].slice(1).replace(/,/g,''))}
+function run(root){
+  (root||document).querySelectorAll('.pk .pr strong,.qprice,.price strong,.cprice,.efrom').forEach(function(el){
+    if(el.querySelector('.azn')||el.closest('.svcbar'))return;var v=usdOf(el);if(!v)return;
+    var s=document.createElement('span');s.className='az azn';s.textContent=fmt(v);el.appendChild(s)});
+  var ct=document.getElementById('ctot');
+  if(ct&&!document.getElementById('ctot-azn')){var s2=document.createElement('span');s2.id='ctot-azn';s2.className='az azn';ct.parentNode.insertBefore(s2,ct.nextSibling);
+    var up=function(){var m=ct.textContent.match(/\$(\d[\d,]*)/g);s2.textContent=m?fmt(parseFloat(m[m.length-1].slice(1).replace(/,/g,''))):''};up();new MutationObserver(up).observe(ct,{childList:true,characterData:true,subtree:true})}
+  var pb=document.querySelector('.pblock');
+  if(pb&&!document.getElementById('azn-note')){var p=document.createElement('p');p.id='azn-note';p.className='az azn-note';p.textContent='Qiymətlər dollarla müəyyən edilir. Manatla da ödəyə bilərsiniz – ₼ məbləğləri təxminidir (1 $ = '+RATE.toFixed(2)+' ₼).';pb.parentNode.insertBefore(p,pb)}
+}
+window.EG_azn=run;
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){run()});else run();
+})();
