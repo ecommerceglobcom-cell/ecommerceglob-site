@@ -1071,3 +1071,5 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .cat-note{margin:18px 0 0;padding:12px 16px;border-radius:12px;background:#fff;border:1px dashed var(--line);font-size:14px;color:#374151}
 .sv-calc{max-width:560px;margin:0 auto}
 .sv-calc .pside{position:static!important;width:auto!important}
+.sv-note{margin:4px 0 0 54px;padding:10px 14px;border-radius:12px;background:#f0fafb;border:1px solid #cfe9ec;font-size:14px;color:#0b3b45}
+@media(max-width:600px){.sv-note{margin-left:0}}
