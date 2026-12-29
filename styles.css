@@ -1087,3 +1087,4 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .sv-incs .pk h3{font-size:16px}
 .sv-side .sv-sticky{position:static}
 .sv-incs .pk,.sv-incs .rv,.sv-calc-side .rv,.sv-calc-side .pside{opacity:1!important;transform:none!important}
+.sv-pknote{margin:10px 0 2px;padding:10px 12px;border-radius:10px;background:#f6fafb;font-size:13px;line-height:1.5;color:#374151}
