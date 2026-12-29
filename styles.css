@@ -1100,3 +1100,7 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .sv-mini{position:relative;margin-top:22px;border:1px dashed #9cc9cf;background:#fbfefe;padding:22px 18px 18px}
 .sv-mini h3{font-size:16px;margin:0 0 6px}.sv-mini p{font-size:14px;line-height:1.5;color:#4b5563;margin:0 0 8px}
 .sv-mini-t{color:#0b3b45!important}.sv-mini .btn{margin-top:4px;color:var(--teal,#0b6e78);border:1.5px solid var(--teal,#0b6e78);background:#fff}
+.sv-intro{margin:0 0 18px;color:#374151;line-height:1.55}
+.sv-pkg3{grid-template-columns:repeat(3,1fr)}
+.sv-pkc.no .sv-pkbadge{background:#dcfce7;color:#166534}
+@media(max-width:800px){.sv-pkg3{grid-template-columns:1fr}}
