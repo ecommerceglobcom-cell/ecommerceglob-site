@@ -1097,3 +1097,6 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .sv-pkbadge{position:absolute;top:-11px;left:16px;background:#fde68a;color:#7a5200;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
 #paket-ferqi{scroll-margin-top:120px}
 @media(max-width:640px){.sv-pkg{grid-template-columns:1fr}}
+.sv-mini{position:relative;margin-top:22px;border:1px dashed #9cc9cf;background:#fbfefe;padding:22px 18px 18px}
+.sv-mini h3{font-size:16px;margin:0 0 6px}.sv-mini p{font-size:14px;line-height:1.5;color:#4b5563;margin:0 0 8px}
+.sv-mini-t{color:#0b3b45!important}.sv-mini .btn{margin-top:4px;color:var(--teal,#0b6e78);border:1.5px solid var(--teal,#0b6e78);background:#fff}
