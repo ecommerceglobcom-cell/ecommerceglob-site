@@ -1088,3 +1088,12 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .sv-side .sv-sticky{position:static}
 .sv-incs .pk,.sv-incs .rv,.sv-calc-side .rv,.sv-calc-side .pside{opacity:1!important;transform:none!important}
 .sv-pknote{margin:10px 0 2px;padding:10px 12px;border-radius:10px;background:#f6fafb;font-size:13px;line-height:1.5;color:#374151}
+.sv-pkhelp{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--teal,#0b6e78);text-decoration:none}
+.sv-pkg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sv-pkc{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.sv-pkc.amz{border-color:#0b6e78;box-shadow:0 0 0 1px #0b6e78 inset}
+.sv-pkc h3{margin:0 0 6px;font-size:18px}.sv-pkc p{margin:0 0 10px;font-size:15px;line-height:1.5;color:#374151}.sv-pkc p:last-child{margin:0}
+.sv-pkfor{color:#0b3b45!important;font-weight:500}
+.sv-pkbadge{position:absolute;top:-11px;left:16px;background:#fde68a;color:#7a5200;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
+#paket-ferqi{scroll-margin-top:120px}
+@media(max-width:640px){.sv-pkg{grid-template-columns:1fr}}
