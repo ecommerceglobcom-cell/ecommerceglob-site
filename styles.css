@@ -1125,3 +1125,4 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .sv-pkg:has(.sv-pkc:nth-child(3)){grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.sv-pkg:has(.sv-pkc:nth-child(3)){grid-template-columns:1fr}}
 .tw-warn{margin:12px 0 0!important;padding:10px 12px;border-radius:10px;background:#fff7e6;border:1px solid #f3d28a;font-size:14px}
 .sv-info{background:#fff;border:1px solid var(--line);border-left:4px solid #0b6e78;border-radius:16px;padding:20px 22px}.sv-info h2{font-size:20px!important;margin-bottom:10px!important}.sv-info p{margin:0 0 10px;line-height:1.6;color:#374151}.sv-info p:last-child{margin:0}
+.sv-mini-ol{margin:4px 0 12px;padding-left:18px;font-size:14px;color:#374151;line-height:1.5}.sv-mini-ol li{margin:4px 0}
