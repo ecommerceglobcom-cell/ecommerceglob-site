@@ -1122,3 +1122,4 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .tw-cta p{margin:0;flex:1 1 260px;font-weight:600}.tw-cta .btn-line{color:#fff;border:1.5px solid rgba(255,255,255,.6);background:transparent}
 .tw-note{margin:12px 0 0;font-size:13px;color:#6b7280}
 @media(max-width:760px){.tw-grid,.tw-two{grid-template-columns:1fr}}
+.sv-pkg:has(.sv-pkc:nth-child(3)){grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.sv-pkg:has(.sv-pkc:nth-child(3)){grid-template-columns:1fr}}
