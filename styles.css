@@ -1133,3 +1133,4 @@ body.svcfocused>section:not(.svcfocus){display:none!important}
 .sv-pg ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.5;color:#374151}.sv-pg li{margin:3px 0}
 @media(max-width:700px){.sv-prog{grid-template-columns:1fr}}
 .sv-bonus{position:relative;background:linear-gradient(135deg,#fffbeb,#fff);border:1.5px solid #f3d28a;border-radius:18px;padding:26px 22px 20px}.sv-bonus .sv-pkbadge{top:-12px}.sv-bonus h2{font-size:20px!important;margin-bottom:10px!important}.sv-bonus p{margin:0 0 10px;line-height:1.6;color:#374151}
+.sv-info{scroll-margin-top:90px}
