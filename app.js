@@ -305,7 +305,7 @@ var b=document.createElement('a');b.className='ny-bar';b.href='services.html';
 b.innerHTML='<span class="ny-ic">🎄</span>'+L('New Year sale: <b>10% off</b> most services – until 8 January','Yeni il endirimi: əksər xidmətlərə <b>10%</b> – 8 yanvara qədər','Yılbaşı indirimi: çoğu hizmette <b>%10</b> – 8 Ocak\'a kadar','Новогодняя скидка: <b>10%</b> на большинство услуг – до 8 января')+'<span class="ny-go">'+L('See prices →','Qiymətlərə baxın →','Fiyatları görün →','Смотреть цены →')+'</span>';
 document.body.insertBefore(b,document.body.firstChild);
 /* strike prices */
-var MAP={'450':'405','500':'450','550':'495','600':'540','650':'585','139':'125','250':'225','150':'135','299':'269','249':'224','199':'179','149':'134','349':'314','699':'629','69':'62','179':'161'};
+var MAP={'450':'405','500':'450','550':'495','600':'540','650':'585','139':'125','250':'225','150':'135','299':'269','249':'224','199':'179','149':'134','349':'314','699':'629','69':'62','179':'161','129':'116','219':'197'};
 var SEL='.cprice,.pk .pr strong,.ctable td,.qprice,.price strong,.efrom,.promo b,.ctry .cbox h3 small';
 document.querySelectorAll(SEL).forEach(function(el){
  if(el.closest('#bundles,#uae,#trademark')||el.dataset.ny)return;el.dataset.ny='1';
