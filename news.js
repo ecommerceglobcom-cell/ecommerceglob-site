@@ -2,6 +2,75 @@
    To add news: copy one block {...}, put it FIRST in the list, change the texts. Newest first. */
 window.EG_NEWS = [
 {
+ id: '2027-01-cbp-foreign-ior', date: '2027-01-01', tag: 'CBP',
+ title: {
+  az: 'ABŞ gömrüyü: xarici idxalçılar üçün yeni qaydalar 5 yanvardan',
+  en: 'US customs: new rules for foreign importers from January 5',
+  tr: 'ABD gümrüğü: yabancı ithalatçılar için yeni kurallar 5 Ocak\'ta başlıyor',
+  ru: 'Таможня США: новые правила для иностранных импортёров с 5 января'
+ },
+ what: {
+  az: 'CBP-nin xarici idxalçılar (importer of record) haqqında qaydası 5 yanvar 2027-də qüvvəyə minir: hər bəyannamədə idxalçının ABŞ və ya xarici statusu göstərilməlidir, göstərilməsə yük qəbul edilmir. CTPAT üzvü olmayan xarici idxalçı üçün 6 may 2027-dən yalnız CTPAT statuslu gömrük brokeri bəyannamə verə biləcək. CTPAT-a 31 yanvara qədər müraciət edənlərə güzəşt var.',
+  en: 'CBP\'s rule on foreign importers of record takes effect on January 5, 2027: every entry must state whether the importer is US or foreign, or it is rejected. From May 6, 2027, only a CTPAT-status customs broker can file entries for a foreign importer that is not in CTPAT. Importers that apply to CTPAT by January 31 get an exemption.',
+  tr: 'CBP\'nin yabancı ithalatçılar (importer of record) kuralı 5 Ocak 2027\'de yürürlüğe giriyor: her beyannamede ithalatçının ABD\'li mi yabancı mı olduğu belirtilmeli, aksi halde giriş reddediliyor. 6 Mayıs 2027\'den itibaren CTPAT üyesi olmayan yabancı ithalatçı adına yalnızca CTPAT statülü gümrük müşaviri beyanname verebilecek. 31 Ocak\'a kadar CTPAT\'a başvuranlara muafiyet tanınıyor.',
+  ru: 'С 5 января 2027 действует правило CBP об иностранных импортёрах (importer of record): в каждой декларации нужно указать, американский импортёр или иностранный, иначе груз не примут. С 6 мая 2027 за иностранного импортёра без CTPAT декларацию сможет подать только брокер со статусом CTPAT. Для тех, кто подаст заявку в CTPAT до 31 января, есть исключение.'
+ },
+ impact: {
+  az: 'ABŞ-a (məsələn, FBA anbarına) yükü öz adınızla göndərirsinizsə, bu həftə brokerinizdən və ya karqo şirkətinizdən soruşun: CTPAT statusu varmı və yeni bəyannamə qaydasına hazırdırmı? Əks halda may ayından yükləriniz gecikə bilər.',
+  en: 'If you ship to the US (for example, to FBA) under your own name as importer, ask your broker or forwarder this week whether they have CTPAT status and are ready for the new declaration. Otherwise your shipments may be delayed from May.',
+  tr: 'ABD\'ye (örneğin FBA deposuna) kendi adınıza ithalatçı olarak gönderim yapıyorsanız, bu hafta müşavirinize veya kargo firmanıza CTPAT statüsü olup olmadığını ve yeni beyana hazır olup olmadıklarını sorun. Aksi halde Mayıs\'tan itibaren gönderileriniz gecikebilir.',
+  ru: 'Если вы отправляете товар в США (например, на склад FBA) от своего имени как импортёр, на этой неделе спросите брокера или карго-компанию, есть ли у них статус CTPAT и готовы ли они к новой декларации. Иначе с мая грузы могут задерживаться.'
+ },
+ src: 'CBP / Akin Gump', url: 'https://www.akingump.com/en/insights/alerts/cbp-announces-phased-enforcement-of-foreign-importer-of-record-rule',
+ cta: { href: 'pricing.html#llc', t: { az: 'ABŞ şirkəti (LLC) xidməti', en: 'US company (LLC) service', tr: 'ABD şirketi (LLC) hizmeti', ru: 'Услуга: компания в США (LLC)' } }
+},
+{
+ id: '2027-01-amazon-bundles', date: '2027-01-01', tag: 'Amazon',
+ title: {
+  az: 'Amazon 11 yanvardan satıcının özü yığdığı dəstləri bağlayır',
+  en: 'Amazon starts removing seller-made bundles from January 11',
+  tr: 'Amazon 11 Ocak\'tan itibaren satıcının kendi hazırladığı setleri kaldırıyor',
+  ru: 'Amazon с 11 января начинает снимать наборы, собранные продавцами'
+ },
+ what: {
+  az: 'Amazon-un yeni dəst (bundle) qaydasına görə, bir ASIN altında satılan dəstlərin çoxunu brendin və ya istehsalçının özü qablaşdırmalıdır. 11 yanvar 2027-dən uyğun olmayan dəst üçün xəbərdarlıq gəlir və satıcıya düzəltmək və ya stoku satmaq üçün 30 gün verilir, sonra listinq deaktiv edilir. Eyni məhsulun çoxlu paketi (multipack) bu qaydaya daxil deyil.',
+  en: 'Under Amazon\'s new bundling policy, most bundles sold under one ASIN must be packaged by the brand or manufacturer. From January 11, 2027, a non-compliant bundle gets a notice and the seller has 30 days to fix it or sell through the stock, after which the listing is deactivated. Multipacks of the same product are not covered.',
+  tr: 'Amazon\'un yeni set (bundle) politikasına göre tek ASIN altında satılan setlerin çoğu marka veya üretici tarafından paketlenmiş olmalı. 11 Ocak 2027\'den itibaren uygun olmayan set için uyarı geliyor; satıcıya düzeltmek ya da stoku eritmek için 30 gün veriliyor, ardından ilan devre dışı kalıyor. Aynı ürünün çoklu paketleri (multipack) kapsam dışında.',
+  ru: 'По новой политике Amazon большинство наборов под одним ASIN должен упаковывать сам бренд или производитель. С 11 января 2027 за несоответствующий набор приходит уведомление, и у продавца есть 30 дней, чтобы исправить листинг или распродать остаток, после чего листинг отключат. Мультипаки одного и того же товара под правило не попадают.'
+ },
+ impact: {
+  az: 'Müxtəlif brendlərdən özünüz dəst yığırsınızsa, yeni partiya sifariş etməyin. Ya brend sahibindən icazə məktubu alın, ya da dəsti öz brendinizlə hazırlanan məhsula çevirin.',
+  en: 'If you assemble bundles from other brands yourself, do not reorder stock. Either get a letter of authorization from the brand owner or turn the bundle into a product made under your own brand.',
+  tr: 'Farklı markaların ürünlerinden kendiniz set hazırlıyorsanız yeni stok siparişi vermeyin. Ya marka sahibinden yetki mektubu alın ya da seti kendi markanızla üretilen bir ürüne dönüştürün.',
+  ru: 'Если вы сами собираете наборы из товаров других брендов, не заказывайте новую партию. Получите письмо-разрешение от владельца бренда или превратите набор в товар под своим брендом.'
+ },
+ src: 'Amazon Seller Forums / PPC Land', url: 'https://ppc.land/amazon-puts-a-30-day-fuse-on-seller-built-bundles-from-january-11/',
+ cta: { href: 'app.html#learn/plan', t: { az: 'Məhsul planınızı yeniləyin', en: 'Update your product plan', tr: 'Ürün planınızı güncelleyin', ru: 'Обновите план по товарам' } }
+},
+{
+ id: '2027-01-usps-rates', date: '2027-01-01', tag: 'USPS',
+ title: {
+  az: 'USPS 17 yanvardan ABŞ daxili göndəriş qiymətlərini artırır',
+  en: 'USPS raises US domestic shipping prices from January 17',
+  tr: 'USPS 17 Ocak\'tan itibaren ABD içi gönderi fiyatlarını artırıyor',
+  ru: 'USPS с 17 января повышает цены на доставку внутри США'
+ },
+ what: {
+  az: 'ABŞ poçtu (USPS) 17 yanvar 2027-dən Ground Advantage, Priority Mail, Priority Mail Express və Parcel Select qiymətlərini orta hesabla 5.9% artırır. Bundan əlavə, yanacaq əlavəsi daimi olur və 11%-ə çatır. Beynəlxalq göndərişlər orta hesabla 7.9% bahalaşır.',
+  en: 'From January 17, 2027, the US Postal Service raises Ground Advantage, Priority Mail, Priority Mail Express and Parcel Select prices by an average of 5.9%. On top of that, the fuel surcharge becomes permanent and reaches 11%. International services rise by an average of 7.9%.',
+  tr: 'ABD Posta Servisi (USPS) 17 Ocak 2027\'den itibaren Ground Advantage, Priority Mail, Priority Mail Express ve Parcel Select fiyatlarını ortalama %5,9 artırıyor. Buna ek olarak yakıt ek ücreti kalıcı hale geliyor ve %11\'e çıkıyor. Uluslararası gönderiler ortalama %7,9 zamlanıyor.',
+  ru: 'С 17 января 2027 Почта США (USPS) повышает цены на Ground Advantage, Priority Mail, Priority Mail Express и Parcel Select в среднем на 5,9%. Кроме того, топливная надбавка становится постоянной и составляет 11%. Международные отправления дорожают в среднем на 7,9%.'
+ },
+ impact: {
+  az: 'Sifarişləri özünüz və ya ABŞ-dakı anbar vasitəsilə USPS ilə göndərirsinizsə (FBM, Etsy, Shopify, eBay), çatdırılma xərcini və satış qiymətini indidən yenidən hesablayın.',
+  en: 'If you ship orders with USPS yourself or through a US warehouse (FBM, Etsy, Shopify, eBay), recalculate shipping costs and selling prices now.',
+  tr: 'Siparişleri kendiniz ya da ABD\'deki bir depo üzerinden USPS ile gönderiyorsanız (FBM, Etsy, Shopify, eBay), kargo maliyetinizi ve satış fiyatınızı şimdiden yeniden hesaplayın.',
+  ru: 'Если вы отправляете заказы через USPS сами или через склад в США (FBM, Etsy, Shopify, eBay), уже сейчас пересчитайте стоимость доставки и цену продажи.'
+ },
+ src: 'USPS Newsroom', url: 'https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm',
+ cta: { href: 'app.html#tools/profit', t: { az: 'Yeni çatdırılma xərci ilə mənfəəti hesablayın', en: 'Recalculate profit with new shipping costs', tr: 'Yeni kargo maliyetiyle kârı hesaplayın', ru: 'Пересчитайте прибыль с новой доставкой' } }
+},
+{
  id: '2026-12-amazon-us-fees', date: '2026-12-26', tag: 'Amazon',
  title: {
   az: 'Amazon ABŞ-da FBA haqlarını 15 yanvardan artırır',
